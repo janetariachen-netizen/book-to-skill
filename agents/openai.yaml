@@ -1,0 +1,4 @@
+interface:
+  display_name: "Book to Skill｜书籍转技能"
+  short_description: "通读书籍正文，转成可执行、可溯源、经测试并可持续改进的独立技能"
+  default_prompt: "请使用 $book-to-skill 将我提供的书籍制作成可长期调用的技能，并按实际用途验证和迭代。"
